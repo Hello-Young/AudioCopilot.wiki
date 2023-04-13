@@ -1,1 +1,1 @@
-# Welcome to the Audio wiki!
+# Welcome to the AudioCopilot wiki!

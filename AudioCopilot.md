@@ -8,6 +8,8 @@ AudioCopilot is a developing project!!
 
 ## DSP
 
+## AMP
+
 ## Android/Linux
 
 ## Audio HAL
